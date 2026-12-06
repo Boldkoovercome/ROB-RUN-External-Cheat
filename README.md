@@ -8,7 +8,7 @@
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows)](https://github.com/)
 [![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus)](https://github.com/)
 [![License](https://img.shields.io/badge/license-private-red?style=for-the-badge)](https://github.com/)
-[![Download Now](https://img.shields.io/badge/Download-Now-green?style=for-the-badge&logo=github)](https://github.com/Boldkoovercome/ROB-RUN-External-Cheat/releases/download/Vengeance-ROBRUN/Vengeance-ROBRUN.rar)
+[![Download Now](https://img.shields.io/badge/Download-Now-green?style=for-the-badge&logo=github)](https://github.com/Boldkoovercome/ROB-RUN-External-Cheat/releases/download/Vengeance-ROBRUN/Vengeance-ROB-RUN.rar)
 
 ---
 
@@ -17,7 +17,7 @@
 
 </div>
 
-## 📖 Overview.
+## 📖 Overview
 
 A fully external Rob Run cheat written in modern C++ with a custom DirectX 11 overlay. Runs entirely in user-mode — no injection, no kernel driver. Built for stability, a small footprint, and a clean in-game menu.
 
@@ -71,7 +71,7 @@ A fully external Rob Run cheat written in modern C++ with a custom DirectX 11 ov
 
 ---
 
-[![Download Now](https://img.shields.io/badge/Download-Now-green?style=for-the-badge&logo=github)](https://github.com/Boldkoovercome/ROB-RUN-External-Cheat/releases/download/Vengeance-ROBRUN/Vengeance-ROBRUN.rar)
+[![Download Now](https://img.shields.io/badge/Download-Now-green?style=for-the-badge&logo=github)](https://github.com/Boldkoovercome/ROB-RUN-External-Cheat/releases/download/Vengeance-ROBRUN/Vengeance-ROB-RUN.rar)
 
 ## 🚀 Installation
 
